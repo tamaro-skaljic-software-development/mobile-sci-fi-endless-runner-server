@@ -116,12 +116,3 @@ Implement deduplication using `config.debounce_milliseconds` in `create_watcher`
 ##### Refactor
 
 Clean up. Run: `cargo test` → all pass → Refactor complete.
-
-### Self-Documenting Code
-
-Code must be self-documenting through clear naming:
-
-- **No abbreviations**: Use `InputOutput` not `Io`, `FileSystemWatcher` not `Watcher`, `DirectoryWalker` not `Walk`.
-- **Descriptive identifiers**: Names should convey meaning without requiring comments.
-- **No redundant comments**: Never document "how" - the code shows that. Only document "what" and "why" when not obvious from the code itself.
-- **Remove comments that repeat the code**: A comment like `/// IO error.` above `Io(io::Error)` adds no value.
